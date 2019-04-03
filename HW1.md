@@ -1,5 +1,5 @@
 Products Page에서 제품 오른쪽에 i버튼을 누르면 제품 상세 페이지로 이동
-제품 상세 페이지에스는 제품 사진과, Manufaturer, Category, 가격, 설명을 볼 수 있다.
+제품 상세 페이지에서는 제품 사진과, Manufaturer, Category, 가격, 설명을 볼 수 있다.
 
 Products Page: 
 ![products](https://github.com/godnjs1118/WebFramework2/blob/master/hw1/products.png)
